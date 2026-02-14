@@ -1,0 +1,9 @@
+public static bool IsValidEmailId(string InputEmail)
+        {
+            Regex regex = new Regex(@"\w+([-+.']\w+)*@\w+([-.]\w+)*\.\w+([-.]\w+)*");
+            Match match = regex.Match(InputEmail);
+            if (match.Success)
+                return true;
+            else
+                return false;
+        } 
